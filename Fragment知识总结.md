@@ -1,3 +1,5 @@
+### 如何在Fragment中使用上下文Context
+[参考](http://www.tuicool.com/articles/umqu2ae)
 ### Fragment的getContext()方法
 
 在api23中，Fragment类引入了mHost
