@@ -7,4 +7,5 @@ Welcome to the Android wiki!
 [插件化开发](https://github.com/lingshuanggumu/Android/wiki/Android%E6%8F%92%E4%BB%B6%E5%8C%96%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0)
 # 开源项目
 [Remusic开源项目代码阅读](https://github.com/lingshuanggumu/Android/wiki/Remusic%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E4%BB%A3%E7%A0%81%E9%98%85%E8%AF%BB)
-# 问题总结
+# Android组件总结
+
