@@ -15,4 +15,5 @@
 
 # 参考资料
 1. [Android]Android插件化开发入门篇，http://www.360doc.com/content/16/0109/15/9200790_526629193.shtml
+2.[滴滴开源业界首个耦合型全兼容Android插件化框架](http://www.tuicool.com/articles/QZnEfeA)
 
