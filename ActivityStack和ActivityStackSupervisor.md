@@ -9,7 +9,7 @@
 6. mTranslucentActivityWaiting
 ### ActivityStack
 ArrayList\<ActivityStack\> mStacks
-### ArrayList<ActivityRecord>
+### ArrayList\<ActivityRecord\>
 1. mLRUActivities
 2. mNoAnimActivities
 3. mUndrawnActivitiesBelowTopTranslucent
@@ -23,12 +23,12 @@ mValidateAppTokens
 1. mHomeStack
 2. mFocusedStack
 3. mLastFocusedStack
-### ArrayList<ActivityRecord>
+### ArrayList\<ActivityRecord\>
 1. mWaitingVisibleActivities
 2. mStoppingActivities
 3. mFinishingActivities
 4. mGoingToSleepActivities
 5. mMultiWindowModeChangedActivities
 6. mPipModeChangedActivities
-### ArrayList<TaskRecord>
+### ArrayList\<TaskRecord\>
 mLockTaskModeTasks
