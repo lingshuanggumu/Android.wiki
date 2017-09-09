@@ -7,6 +7,15 @@ ActivityManagerService(AMS)负责管理系统中四大组件的启动、切换�
 * MainHandler
 2. 系统服务
 * Membinder
+核心：ActivityManagerService.dumpApplicatioinMemoryUsage()
 * GraphicsBinder
+核心：ActivityManagerService.dumpGraphicsHardwareUsage()
 * DbBinder
+核心：ActivityManagerService.dumpDbInfo()
 * CpuBinder
+核心：ActivityManagerService.ProcessCpuTracker
+3. 成员变量
+* ProcessCpuTracker mProcessCpuTracker
+用于收集每个进程处理ANR、电池等CPU使用
+* Thread mProcessCpuThread
+运行时CPU使用收集线程
