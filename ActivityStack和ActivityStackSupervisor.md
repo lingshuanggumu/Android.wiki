@@ -8,14 +8,14 @@
 5. mLastStartedActivity
 6. mTranslucentActivityWaiting
 ### ActivityStack
-ArrayList<ActivityStack> mStacks
+ArrayList\<ActivityStack\> mStacks
 ### ArrayList<ActivityRecord>
 1. mLRUActivities
 2. mNoAnimActivities
 3. mUndrawnActivitiesBelowTopTranslucent
-### ArrayList<TaskRecord>
+### ArrayList\<TaskRecord\>
 mTaskHistory
-### ArrayList<TaskGroup>
+### ArrayList\<TaskGroup\>
 mValidateAppTokens
 # ActivityStackSupervisor
 ## 重要成员变量
