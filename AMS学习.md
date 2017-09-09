@@ -36,3 +36,5 @@ ActivityManagerService(AMS)负责管理系统中四大组件的启动、切换�
   d. mLastBroadcastStats(BroadcastStats)
 
   e. mCurBroadcastStats(BroadcastStats)
+# 进程管理
+在AMS中，和进程管理有关的函数只有两个， 分别是updateLruProcessLocked和updateOomAdjLocked。
