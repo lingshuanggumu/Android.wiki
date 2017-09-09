@@ -1,5 +1,26 @@
 # 概述
 
 # 内部类
+## 重要Handler
 1. ViewRootHandler
+## 输入类
 2. InputStage
+3. AsyncInputStage
+4. NativePreImeInputStage
+5. ViewPreImeInputStage
+6. ImeInputStage
+7. EarlyPostImeInputStage
+8. NativePostImeInputStage
+9. ViewPostImeInputStage
+## xxx
+10. SyntheticInputStage
+11. SyntheticTrackballHandler
+12. TrackballAxis
+13. SyntheticJoystickHandler
+14. SyntheticTouchNavigationHandler
+15. SyntheticKeyboardHandler
+## Runnable类
+16. TraversalRunnable
+17. ConsumeBatchedInputRunnable
+18. ConsumeBatchedInputImmediatelyRunnable
+19. InvalidateOnAnimationRunnable
