@@ -26,8 +26,13 @@ ActivityManagerService(AMS)负责管理系统中四大组件的启动、切换�
 
 运行时CPU使用收集线程
 * 广播相关
+
   a. mBroadcastQueues(BroadcastQueue[])
+
   b. mFgBroadcastQueue(BroadcastQueue)
+
   c. mBgBroadcastQueue(BroadcastQueue)
+
   d. mLastBroadcastStats(BroadcastStats)
+
   e. mCurBroadcastStats(BroadcastStats)
